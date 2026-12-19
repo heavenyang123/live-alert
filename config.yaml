@@ -22,10 +22,10 @@ notify:
 # name 是备注名，不填会自动抓平台上的主播昵称
 rooms:
   # ---------- B站 ----------
-  # 解说Mage · 英雄联盟官方解说，直播间 live.bilibili.com/22508985
+  # mage（解说Mage）· 直播间 live.bilibili.com/22508985
   - platform: bilibili
-    uid: 472497932
-    name: 解说Mage
+    id: 22508985
+    name: mage
 
   # ---------- 虎牙 ----------
   - platform: huya
