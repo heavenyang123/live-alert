@@ -29,18 +29,6 @@ rooms:
 
   # ---------- 虎牙 ----------
   - platform: huya
-    id: 579236
-    name: sask
-
-  - platform: huya
-    id: 518518
-    name: letme
-
-  - platform: huya
-    id: 333003
-    name: 姿态
-
-  - platform: huya
     id: 156397
     name: 凡凡
 
